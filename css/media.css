@@ -1,0 +1,455 @@
+/* MEDIA QUERIES */
+
+/* Phones Portrait */
+@media (max-width: 465px) {
+    .security__panels h3 {
+        font-size: 25px;
+    }
+
+    .security__panels p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Header */
+    .site-header {
+        padding: 0.5rem 1rem;
+    }
+
+    .header-inner {
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nav--desktop {
+        display: none;
+    }
+
+    .header__btn-mobile {
+        display: inline-block;
+    }
+
+    .nav--mobile {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        background-color: #2f2727;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        padding: 10px 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        border-radius: 0 0 10px 10px;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+
+    .nav--mobile.active {
+        max-height: 500px;
+        opacity: 1;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .nav {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        padding: 10px 20px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        border-radius: 0 0 10px 10px;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.3s ease, opacity 0.3s ease;
+    }
+
+    .nav.active {
+        max-height: 500px;
+        opacity: 1;
+    }
+
+    /* Animație burger în X */
+    .burger.open span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .burger.open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger.open span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -5px);
+    }
+
+    .nav a {
+        font-size: 14px;
+    }
+
+    .header__btn {
+        padding: 0.6rem 1rem;
+        font-size: 14px;
+    }
+
+    .header__btn-mobile {
+        display: none;
+    }
+
+    /* Hero */
+    .hero-inner {
+        gap: 24px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        text-align: left;
+    }
+
+    .lead {
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .hero-media {
+        height: 250px;
+        border-radius: 15px;
+    }
+
+    /* WHO - Adaptivitate pentru mobil */
+    .who h2 {
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+    }
+
+    .who-swiper-container {
+        overflow: hidden !important;
+    }
+
+    .who-swiper {
+        overflow: hidden !important;
+    }
+
+    .who-swiper .swiper-wrapper {
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+    .who-swiper .swiper-slide {
+        width: 100% !important;  /* === EXACT UN SLIDE === */
+        margin-right: 0 !important;
+    }
+
+    .who-group {
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .who-group__img {
+        width: 100%;
+        height: 150px;
+        border-radius: 15px;
+    }
+
+    .who-group h3 {
+        font-size: 1.25rem;
+    }
+
+    .who-group p {
+        font-size: 0.85rem;
+    }
+
+    /* Advantages grid */
+    .advantages h2 {
+        font-size: 40px;
+    }
+
+    .advantages-grid {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .adv {
+        max-width: 100%;
+        min-height: 220px;
+        padding: 12px;
+    }
+
+    .adv h3 {
+        font-size: 1.1rem;
+    }
+
+    /* How articles */
+    .how__article {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+        min-height: auto;
+    }
+
+    .how__article-text {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .how__article-img {
+        max-width: 100%;
+        min-height: 200px;
+    }
+
+    /* Security section pentru mobil */
+    .security__blocks {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .security__grid {
+        width: 100%;
+    }
+
+    .security__panels {
+        width: 100%;
+        min-height: 300px;
+    }
+
+    /* Footer pentru mobil */
+    .footer__blocks-top {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .block-left__list,
+    .block-right__list {
+        align-items: center;
+    }
+
+    .block-center__list {
+        justify-content: center;
+    }
+
+    /* Modal pentru mobil */
+    .modal-content {
+        margin: 20% auto;
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+/* Tablets Landscape */
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .lead {
+        font-size: 16px;
+    }
+
+    .hero-media {
+        height: 350px;
+    }
+
+    /* WHO pentru tabletă */
+    .who h2 {
+        font-size: 3rem;
+    }
+
+    .who-swiper-container {
+        overflow: hidden !important;
+    }
+
+    .who-swiper .swiper-wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .swiper-slide {
+        width: calc(50% - 30px) !important;
+        /* Mai mult spațiu între slide-uri */
+        margin-right: 20px;
+    }
+
+    .who-group {
+        max-width: 100%;
+        flex-direction: row;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .who-group__text {
+        width: 60%;
+    }
+
+    .who-group__text h3 {
+        font-size: 25px;
+    }
+
+    .who-group__img {
+        width: 40%;
+        height: 200px;
+    }
+
+    /* Advantages pentru tabletă */
+    .adv {
+        min-height: 250px;
+        max-width: calc(50% - 6px);
+    }
+
+    .adv h3 {
+        font-size: 1.2rem;
+    }
+
+    /* How articles pentru tabletă */
+    .how__article {
+        min-height: 350px;
+        gap: 50px;
+    }
+
+    .how__article-img {
+        min-height: 250px;
+    }
+
+    /* Security pentru tabletă */
+    .security__blocks {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .security__grid {
+        width: 100%;
+    }
+
+    .security__panels {
+        width: 100%;
+    }
+}
+
+/* Desktop mic (1025px - 1219px) */
+@media (min-width: 1025px) and (max-width: 1219px) {
+    .who-swiper-container {
+        overflow: hidden !important;
+    }
+
+    .who-swiper .swiper-wrapper {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .swiper-slide {
+        width: calc(50% - 30px) !important;
+        margin-right: 20px;
+    }
+
+    .who-group__text {
+        width: 50%;
+    }
+
+    .who-group__text h3 {
+        font-size: 25px;
+    }
+
+    .who-group__img {
+        width: 50%;
+    }
+
+    .adv {
+        max-width: calc(33.333% - 8px);
+    }
+}
+
+/* Desktop mare (1220px+) */
+@media (min-width: 1220px) {
+    .who {
+        position: relative;
+        overflow: visible !important;
+    }
+
+    .who-swiper-container {
+        width: 100%;
+        margin-left: 0;
+        transform: none;
+        overflow: visible !important;
+    }
+
+    .who-swiper {
+        width: 100%;
+        overflow: visible !important;
+        position: relative;
+        left: 0;
+        transform: none;
+        padding-right: 0;
+    }
+
+
+    .who-swiper .swiper-wrapper {
+        padding-left: 0;
+        padding-right: 300px;
+        /* Doar spațiu pentru ultimul slide */
+        justify-content: flex-start !important;
+    }
+
+    .swiper-slide {
+        width: 722px !important;
+        flex-shrink: 0;
+        margin-right: 24px;
+    }
+
+    .who-swiper-container::after,
+    .who-swiper-container::before {
+        display: none;
+    }
+
+    .hero-text h1 {
+        font-size: 55px;
+    }
+
+    .lead {
+        font-size: 18px;
+    }
+
+    .hero-media {
+        height: 500px;
+    }
+
+    .who-group__img {
+        width: 250px;
+        height: 280px;
+    }
+
+    .adv {
+        min-height: 282px;
+        max-width: calc(33.333% - 8px);
+    }
+}
+
+/* Ajustări pentru secțiunea Security pe ecrane mici */
+@media (max-width: 720px) {
+    .security__grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .security__meta .security__label {
+        font-size: 0.88rem;
+    }
+
+    .security__panels {
+        padding: 20px;
+    }
+}
